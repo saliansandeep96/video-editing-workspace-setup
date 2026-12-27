@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      body { font-family: "Inter", sans-serif; color: #fff; }
+      #title { position: absolute; left: 128px; top: 300px; width: 750px; font-size: 104px; font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; }
+      #title span { display: block; }
+      .cap { position: absolute; left: 128px; top: 860px; width: 640px; text-wrap: balance; font-size: 72px; font-weight: 800; line-height: 1.15; }
+      .cap span { display: inline-block; -webkit-text-stroke: 12px #111; paint-order: stroke fill; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="16.6" data-width="1080" data-height="1920">
+      <video id="a-roll" class="clip" src="clip-vertical.mp4" playsinline data-start="0" data-duration="16.6" data-track-index="0"
+        data-has-audio="true" style="position: absolute; inset: 0; width: 100%; height: 100%"></video>
+      <div id="title" class="clip" data-start="0" data-duration="4.7" data-track-index="1"><span id="t1">Free to use,</span><span id="t2">even for work</span></div>
+      <div id="cap0" class="clip cap" data-track-kind="captions" data-start="0.2" data-duration="0.8" data-track-index="2"><span id="cap0t">Hello.</span></div>
+      <div id="cap1" class="clip cap" data-track-kind="captions" data-start="1.0" data-duration="1.54" data-track-index="2"><span id="cap1t">This is an example video</span></div>
+      <div id="cap2" class="clip cap" data-track-kind="captions" data-start="2.54" data-duration="1.04" data-track-index="2"><span id="cap2t">for your convenience</span></div>
+      <div id="cap3" class="clip cap" data-track-kind="captions" data-start="3.58" data-duration="1.16" data-track-index="2"><span id="cap3t">and pleasure.</span></div>
+      <div id="cap4" class="clip cap" data-track-kind="captions" data-start="4.74" data-duration="0.96" data-track-index="2"><span id="cap4t">You are allowed</span></div>
+      <div id="cap5" class="clip cap" data-track-kind="captions" data-start="5.7" data-duration="1.24" data-track-index="2"><span id="cap5t">to use this voice</span></div>
+      <div id="cap6" class="clip cap" data-track-kind="captions" data-start="6.94" data-duration="1.14" data-track-index="2"><span id="cap6t">for any purpose,</span></div>
+      <div id="cap7" class="clip cap" data-track-kind="captions" data-start="8.08" data-duration="2.28" data-track-index="2"><span id="cap7t">including commercial uses.</span></div>
+      <div id="cap8" class="clip cap" data-track-kind="captions" data-start="10.36" data-duration="1.06" data-track-index="2"><span id="cap8t">On the bottom right,</span></div>
+      <div id="cap9" class="clip cap" data-track-kind="captions" data-start="11.42" data-duration="1.58" data-track-index="2"><span id="cap9t">you can see the time.</span></div>
+      <div id="cap10" class="clip cap" data-track-kind="captions" data-start="13.0" data-duration="1.1" data-track-index="2"><span id="cap10t">When the time reaches</span></div>
+      <div id="cap11" class="clip cap" data-track-kind="captions" data-start="14.1" data-duration="1.12" data-track-index="2"><span id="cap11t">40 seconds,</span></div>
+      <div id="cap12" class="clip cap" data-track-kind="captions" data-start="15.22" data-duration="1.38" data-track-index="2"><span id="cap12t">I will say banana.</span></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.from("#t1", { opacity: 0, y: 50, duration: 0.45, ease: "power3.out" }, 0.05);
+      tl.from("#t2", { opacity: 0, y: 50, duration: 0.45, ease: "power3.out" }, 0.2);
+      tl.to("#t1, #t2", { opacity: 0, duration: 0.3, ease: "power2.in" }, 4.35);
+      tl.from("#cap0t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 0.2);
+      tl.from("#cap1t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 1.0);
+      tl.from("#cap2t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 2.54);
+      tl.from("#cap3t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 3.58);
+      tl.from("#cap4t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 4.74);
+      tl.from("#cap5t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 5.7);
+      tl.from("#cap6t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 6.94);
+      tl.from("#cap7t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 8.08);
+      tl.from("#cap8t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 10.36);
+      tl.from("#cap9t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 11.42);
+      tl.from("#cap10t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 13.0);
+      tl.from("#cap11t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 14.1);
+      tl.from("#cap12t", { opacity: 0, y: 18, duration: 0.12, ease: "power2.out" }, 15.22);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
