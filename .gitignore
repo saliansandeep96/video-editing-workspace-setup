@@ -1,0 +1,18 @@
+# Tools (installed separately, see EDITING.md)
+/bin
+/whisper.cpp
+/auto-editor
+/hyperframes
+node_modules/
+
+# Secrets
+.env
+.env.*
+
+# Generated
+.hyperframes/
+renders/
+*.wav
+/samples/sample_cut.mp4
+/samples/sample_titled.mp4
+/samples/sample_final.mp4

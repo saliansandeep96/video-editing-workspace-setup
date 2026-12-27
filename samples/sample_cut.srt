@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:04,140
+ Hello, this is an example video for your convenience and pleasure
+
+2
+00:00:04,380 --> 00:00:11,180
+ You are allowed to use this voice for any purpose including commercial uses on the bottom, right?
+
+3
+00:00:11,180 --> 00:00:16,220
+ You can see the time when the time reaches 40 seconds. I will say banana
+
