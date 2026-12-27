@@ -54,8 +54,8 @@ Run every command from this folder. Replace `input.mp4` with your clip.
 
 ## Brand
 
-There is no `DESIGN.md` in this folder yet. Once there is one, read it before every edit and use its colors,
-fonts and caption style. `hyperframes/DESIGN.md` is that project's own brand file, not ours.
+Read `DESIGN.md` before every edit and use its colors, fonts and caption style.
+`hyperframes/DESIGN.md` is that project's own brand file, not ours.
 
 ## Setting up a fresh copy
 
