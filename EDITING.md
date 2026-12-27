@@ -57,17 +57,16 @@ Run every command from this folder. Replace `input.mp4` with your clip.
 There is no `DESIGN.md` in this folder yet. Once there is one, read it before every edit and use its colors,
 fonts and caption style. `hyperframes/DESIGN.md` is that project's own brand file, not ours.
 
-## Tools are not in this repository
+## Setting up a fresh copy
 
-A fresh clone has only this guide and the samples. The commands above expect these in this folder:
+The tools are not in this repository. This installs them into this folder, at the versions it was tested with:
 
-- `whisper.cpp/`: [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp), built, with the `small.en` model downloaded
-- `hyperframes/`: [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes), after `bun install` and `bun run build`
-- `bin/auto-editor`: the binary from [auto-editor's releases](https://github.com/WyattBlue/auto-editor/releases)
-- `bin/whisper-cli`: a link to `whisper.cpp/build/bin/whisper-cli`
-- `bin/hyperframes`: a link to `hyperframes/packages/cli/dist/cli.js`
+```bash
+./setup.sh
+```
 
-FFmpeg must be installed on the system.
+You need git, curl, cmake, a C++ compiler, FFmpeg, Node 22.19 or newer and bun first. The script never uses admin
+rights; it names anything missing and stops. It works on Linux and on Macs with Apple silicon. Allow about 4 GB of disk.
 
 ## Not installed
 
